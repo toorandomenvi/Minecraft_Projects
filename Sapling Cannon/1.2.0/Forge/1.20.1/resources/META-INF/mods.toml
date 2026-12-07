@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="saplingcannon"
+version="1.2.0"
+displayName="Sapling Cannon"
+authors="You"
+description='''A friendly shirt-cannon style launcher that scatters and plants saplings. Uses 1 gunpowder per shot.'''
+
+[[dependencies.saplingcannon]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.saplingcannon]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

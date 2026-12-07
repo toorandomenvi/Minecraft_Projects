@@ -1,0 +1,14 @@
+{
+  "item.saplingcannon.sapling_cannon": "Sapling Cannon",
+  "item.saplingcannon.compost_cannon": "Compost Cannon",
+  "item.saplingcannon.compost": "Compost",
+  "entity.saplingcannon.sapling_projectile": "Launched Sapling",
+  "entity.saplingcannon.compost_projectile": "Launched Compost",
+  "message.saplingcannon.no_saplings": "No saplings to launch!",
+  "message.saplingcannon.no_compost": "No compost to launch!",
+  "message.saplingcannon.no_gunpowder": "The cannon needs gunpowder!",
+  "tooltip.saplingcannon.line1": "Scatters up to %s saplings and plants them",
+  "tooltip.saplingcannon.line2": "Uses 1 gunpowder per shot",
+  "tooltip.saplingcannon.compost_cannon.line1": "Scatters up to %s compost, each splashing a %s-block area",
+  "tooltip.saplingcannon.compost": "Always grows saplings into trees. Works like bone meal on everything else."
+}

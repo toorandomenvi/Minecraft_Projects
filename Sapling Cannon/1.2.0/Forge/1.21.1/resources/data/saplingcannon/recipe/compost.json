@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "saplingcannon:compost_food"
+    },
+    {
+      "tag": "saplingcannon:compost_food"
+    },
+    {
+      "tag": "saplingcannon:compost_food"
+    },
+    {
+      "item": "minecraft:bone_meal"
+    }
+  ],
+  "result": {
+    "id": "saplingcannon:compost",
+    "count": 1
+  }
+}

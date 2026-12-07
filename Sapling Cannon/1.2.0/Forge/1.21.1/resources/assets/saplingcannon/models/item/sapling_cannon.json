@@ -1,0 +1,113 @@
+{
+  "credit": "Sapling Cannon",
+  "gui_light": "front",
+  "textures": {
+    "barrel": "saplingcannon:item/sapling_cannon_barrel",
+    "trim": "saplingcannon:item/sapling_cannon_trim",
+    "muzzle": "saplingcannon:item/sapling_cannon_muzzle",
+    "grip": "saplingcannon:item/sapling_cannon_grip",
+    "sapling": "minecraft:block/oak_sapling",
+    "particle": "saplingcannon:item/sapling_cannon_barrel"
+  },
+  "elements": [
+    {
+      "name": "barrel",
+      "from": [5, 7, 2], "to": [11, 13, 15],
+      "faces": {
+        "north": {"texture": "#barrel"}, "south": {"texture": "#barrel"},
+        "east": {"texture": "#barrel"}, "west": {"texture": "#barrel"},
+        "up": {"texture": "#barrel"}, "down": {"texture": "#barrel"}
+      }
+    },
+    {
+      "name": "muzzle_ring",
+      "from": [4, 6, 0], "to": [12, 14, 3],
+      "faces": {
+        "north": {"uv": [0, 0, 16, 16], "texture": "#muzzle"},
+        "south": {"texture": "#trim"},
+        "east": {"texture": "#trim"}, "west": {"texture": "#trim"},
+        "up": {"texture": "#trim"}, "down": {"texture": "#trim"}
+      }
+    },
+    {
+      "name": "back_cap",
+      "from": [4.5, 6.5, 14], "to": [11.5, 13.5, 16],
+      "faces": {
+        "north": {"texture": "#trim"}, "south": {"texture": "#trim"},
+        "east": {"texture": "#trim"}, "west": {"texture": "#trim"},
+        "up": {"texture": "#trim"}, "down": {"texture": "#trim"}
+      }
+    },
+    {
+      "name": "hopper",
+      "from": [6, 13, 9], "to": [10, 15, 13],
+      "faces": {
+        "north": {"texture": "#trim"}, "south": {"texture": "#trim"},
+        "east": {"texture": "#trim"}, "west": {"texture": "#trim"},
+        "up": {"texture": "#grip"}, "down": {"texture": "#trim"}
+      }
+    },
+    {
+      "name": "fore_grip",
+      "from": [6.5, 5, 3.5], "to": [9.5, 7, 7.5],
+      "faces": {
+        "north": {"texture": "#grip"}, "south": {"texture": "#grip"},
+        "east": {"texture": "#grip"}, "west": {"texture": "#grip"},
+        "up": {"texture": "#grip"}, "down": {"texture": "#grip"}
+      }
+    },
+    {
+      "name": "handle",
+      "from": [7, 1, 9.5], "to": [9, 7, 12.5],
+      "rotation": {"angle": -22.5, "axis": "x", "origin": [8, 7, 11]},
+      "faces": {
+        "north": {"texture": "#grip"}, "south": {"texture": "#grip"},
+        "east": {"texture": "#grip"}, "west": {"texture": "#grip"},
+        "up": {"texture": "#grip"}, "down": {"texture": "#grip"}
+      }
+    },
+    {
+      "name": "sapling_vertical",
+      "from": [8, 5, -7], "to": [8, 15, 3],
+      "faces": {
+        "east": {"uv": [0, 0, 16, 16], "rotation": 90, "texture": "#sapling"},
+        "west": {"uv": [0, 0, 16, 16], "rotation": 270, "texture": "#sapling"}
+      }
+    },
+    {
+      "name": "sapling_horizontal",
+      "from": [3, 10, -7], "to": [13, 10, 3],
+      "faces": {
+        "up": {"uv": [0, 0, 16, 16], "texture": "#sapling"},
+        "down": {"uv": [0, 0, 16, 16], "rotation": 180, "texture": "#sapling"}
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 3, -2.5],
+      "scale": [0.85, 0.85, 0.85]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 4, 0],
+      "translation": [1, 2, -1],
+      "scale": [0.7, 0.7, 0.7]
+    },
+    "gui": {
+      "rotation": [90, -60, 90],
+      "translation": [0, 0, 0],
+      "scale": [0.75, 0.75, 0.75]
+    },
+    "ground": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 3, 0],
+      "scale": [0.5, 0.5, 0.5]
+    },
+    "fixed": {
+      "rotation": [0, -90, 0],
+      "translation": [0, 0, 0],
+      "scale": [0.7, 0.7, 0.7]
+    }
+  }
+}
